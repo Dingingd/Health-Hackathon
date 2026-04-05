@@ -1,0 +1,2 @@
+[console_scripts]
+motion-screener = parkinsons_screener.cli:main

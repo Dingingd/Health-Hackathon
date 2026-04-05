@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: parkinsons-early-motion-screener
+Version: 0.1.0
+Summary: Hackathon proof-of-concept for video-based Parkinsonian motion screening.
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.26
+Requires-Dist: opencv-python>=4.9
+Requires-Dist: scikit-learn>=1.4
+Requires-Dist: mediapipe>=0.10
